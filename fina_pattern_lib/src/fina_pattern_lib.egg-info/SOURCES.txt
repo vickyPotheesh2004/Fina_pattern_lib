@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/fina_pattern_lib.egg-info/PKG-INFO
+src/fina_pattern_lib.egg-info/SOURCES.txt
+src/fina_pattern_lib.egg-info/dependency_links.txt
+src/fina_pattern_lib.egg-info/top_level.txt
+src/pattern_lib/__init__.py
+src/pattern_lib/anti_patterns.py
+src/pattern_lib/base.py
+src/pattern_lib/classify.py
+src/pattern_lib/entities.py
+src/pattern_lib/exceptions.py
+src/pattern_lib/modifiers.py
+src/pattern_lib/periods.py
+src/pattern_lib/question_types.py
+src/pattern_lib/registry.py
